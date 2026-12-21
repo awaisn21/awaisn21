@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Muhammad Awais Nadeem. Full-stack developer in Lahore.">
+  <rect width="1200" height="300" fill="#F7F4ED"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" fill="none" stroke="#DDD7CA"/>
+  <rect x="64" y="72" width="44" height="4" fill="#C4924A"/>
+  <text x="62" y="156" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#1A1815">Muhammad Awais Nadeem</text>
+  <text x="64" y="214" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" fill="#6A645A">Full-stack developer. Computer Science at LUMS, Lahore.</text>
+</svg>
