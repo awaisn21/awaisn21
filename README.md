@@ -15,7 +15,7 @@ Most of this code is private, so the links go to the live sites.
 | :--- | :--- | :--- |
 | **[LUMSight](https://lumsight.me)** | Search LUMS courses and instructors and read student reviews. I founded it and built it solo. | React, TypeScript, Supabase |
 | **[Laveor](https://laveor.com)** | Online store for the leather goods brand I co-founded. Laptop sleeves, handmade in Pakistan. | React, Shopify |
-| **Innowi Partner Portal** | Quoting and e-signature portal used at Innowi. I built it end to end as an intern to replace quoting by spreadsheet. | Next.js, PostgreSQL, Supabase |
+| **[Innowi Partner Portal](https://isoweb.innowi.com)** | Quoting and e-signature portal used at Innowi (sign-in required). I built it end to end as an intern to replace quoting by spreadsheet. | Next.js, PostgreSQL, Supabase |
 | **Orynto** | Gmail assistant that sorts email, catches deadlines and writes a daily briefing. In development. | Next.js, Prisma, Llama 3.3 |
 | **Umrah Companion** | Mobile guide for Umrah, with Urdu and Arabic support. In development. | React Native, Expo |
 
