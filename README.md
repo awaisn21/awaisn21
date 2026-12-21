@@ -24,7 +24,7 @@ Most of this code is private, so the links go to the live sites.
 | Project | What it does | Built with |
 | :--- | :--- | :--- |
 | **[Desk Screen](https://github.com/awaisn21/desk-screen)** | Full-screen art and music for a second monitor. [Try it live](https://desk-screen.vercel.app). | JavaScript, Web Audio |
-| **[Flow](https://github.com/awaisn21/flow)** | Tasks, calendar and reminders in one app that works offline. | JavaScript, PWA |
+| **[Flow](https://github.com/awaisn21/flow)** | Tasks, calendar and reminders in one app that works offline. [Try it live](https://flow-what.vercel.app). | JavaScript, PWA |
 | **[Ridgeline](https://ridgeline-pi.vercel.app)** | Helps Mars crews find their way on foot without GPS. Team entry, NASA Space Apps 2026. | Web app |
 
 ## Two problems I liked solving
