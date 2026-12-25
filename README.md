@@ -16,7 +16,7 @@ Most of this code is private, so the links go to the live sites.
 | **[LUMSight](https://lumsight.me)** | Search LUMS courses and instructors and read student reviews. I founded it and built it solo. | React, TypeScript, Supabase |
 | **[Laveor](https://laveor.com)** | Online store for the leather goods brand I co-founded. Laptop sleeves, handmade in Pakistan. | React, Shopify |
 | **[Innowi Partner Portal](https://isoweb.innowi.com)** | Quoting and e-signature portal used at Innowi (sign-in required). I built it end to end as an intern to replace quoting by spreadsheet. | Next.js, PostgreSQL, Supabase |
-| **Orynto** | Gmail assistant that sorts email, catches deadlines and writes a daily briefing. In development. | Next.js, Prisma, Llama 3.3 |
+| **Orinto** | Gmail assistant that sorts email, catches deadlines and writes a daily briefing. In development. | Next.js, Prisma, Llama 3.3 |
 | **Umrah Companion** | Mobile guide for Umrah, with Urdu and Arabic support. In development. | React Native, Expo |
 
 ## Open code and side projects
@@ -25,7 +25,7 @@ Most of this code is private, so the links go to the live sites.
 | :--- | :--- | :--- |
 | **[Portfolio](https://github.com/awaisn21/portfolio)** | My personal site, built as one 3D scene you scroll through. [Try it live](https://awaisnadeem.vercel.app). | Next.js, React Three Fiber |
 | **[Desk Screen](https://github.com/awaisn21/desk-screen)** | Full-screen art and music for a second monitor. [Try it live](https://desk-screen.vercel.app). | JavaScript, Web Audio |
-| **[Flow](https://github.com/awaisn21/flow)** | Tasks, calendar and reminders in one app that works offline. [Try it live](https://flow-what.vercel.app). | JavaScript, PWA |
+| **[Flow](https://github.com/awaisn21/flow)** | Tasks, calendar and reminders in one app that works offline. [Try it live](https://kyaflow.vercel.app). | JavaScript, PWA |
 | **[Ridgeline](https://ridgeline-pi.vercel.app)** | Helps Mars crews find their way on foot without GPS. Team entry, NASA Space Apps 2026. | Web app |
 
 ## Two problems I liked solving
